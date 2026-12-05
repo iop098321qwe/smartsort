@@ -294,6 +294,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#loading-and-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Loading and tests
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -390,6 +401,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#loading-and-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Loading and tests
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -424,6 +446,18 @@ Supports undo history, extensions, time, size, and semantic kinds.</p>
 <ul>
 <li>None.</li>
 </ul>
+<h2 id="loading-and-tests">Loading and tests<a class="headerlink" href="#loading-and-tests" title="Permanent link">&para;</a></h2>
+<p>With CBC's <code>cbc_lazy_register</code> helper, <code>cbc-module.sh</code> exposes <code>smartsort</code>
+immediately and loads <code>smartsort.sh</code> on first use. Older CBC versions and
+standalone sourcing load the same implementation eagerly. Reloading the
+entrypoint resets the wrapper; subsequent calls use the loaded function.</p>
+<p>Run the regression check from this repository root:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>tests/test_loading.sh
+</span></code></pre></div>
+<p>Set <code>CBC_TEST_SCRIPT</code> to the absolute path of a CBC script providing
+<code>cbc_lazy_register</code> to include lazy integration. The test compares eager and
+lazy help output and exercises first-use sorting and undo with temporary
+files and an isolated state directory.</p>
 
 
 
@@ -512,7 +546,7 @@ Supports undo history, extensions, time, size, and semantic kinds.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":".","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"search":"./assets/javascripts/workers/search.b6b7e04f.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      <script id="__config" type="application/json">{"annotate":null,"base":".","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.top","navigation.tracking","search.highlight"],"search":"./assets/javascripts/workers/search.b6b7e04f.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
       <script src="./assets/javascripts/bundle.ee611ef6.min.js"></script>
