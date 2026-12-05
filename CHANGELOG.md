@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.2](https://github.com/iop098321qwe/smartsort/compare/v0.1.1...v0.1.2) (2026-12-05)
+
+### Performance Improvements
+
+* **startup:** load sorting implementation on first use ([24d467b](https://github.com/iop098321qwe/smartsort/commit/24d467b72f4e8e8c2afcaefda1149436aeb1e5ef))
+
+### Documentation
+
+* **agents:** explain how to write release-ready commits ([276b633](https://github.com/iop098321qwe/smartsort/commit/276b633cbc78e25795392b7de97a954a6bdd0153))
+* **changelog:** link changelog into zensical docs ([ddfacf1](https://github.com/iop098321qwe/smartsort/commit/ddfacf1107fdfa89f8419bed820eaf55df3e8f8c))
+* **readme:** link README into zensical docs ([afaeda0](https://github.com/iop098321qwe/smartsort/commit/afaeda0d3e1296e42b8a18e9123c9c394f4912bc))
+* **startup:** explain deferred sorting and regression tests ([6ae0858](https://github.com/iop098321qwe/smartsort/commit/6ae0858f6470ff39ef9237b58d3873c79adacc83))
+* **zensical:** add zensical configuration ([29d2a4c](https://github.com/iop098321qwe/smartsort/commit/29d2a4c66bdc328959095c7a0d3f5e11a9c16ee1))
+
 ## [0.1.1](https://github.com/iop098321qwe/smartsort/compare/v0.1.0...v0.1.1) (2026-02-28)
 
 
